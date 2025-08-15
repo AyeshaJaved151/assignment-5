@@ -1,0 +1,27 @@
+
+.btn-blue{
+    color: #5E3BEE;
+    border-color: #5E3BEE;
+    border-radius: 5%;
+}
+.padd{
+    padding-left: 5%;
+    padding-right: 5%;
+}
+.color{
+    background-color: #F5FCFF;
+}
+.btn-lg{
+    background-color: #5E3BEE;
+}
+.pad{
+    padding-top: 5%;
+    padding-left: 3%;
+}
+.upper{
+    transform: translateX(30%);
+    margin-top: -55px;
+}
+.btn-purple{
+    background-color: #5E3BEE;
+}
